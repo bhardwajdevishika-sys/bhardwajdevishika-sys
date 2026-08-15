@@ -120,6 +120,9 @@ Machine Learning project for predicting customer churn using classification algo
 Exploratory Data Analysis project that uncovers trends in Netflix content, genres, release years, ratings and country-wise distribution using Python.
 
 ---
+### 😎 Smart Resume Analyzer
+
+Analysis Resumes and give scores about it, Also gives feedbacks and helps in improve it
 
 
 # 🏆 Certifications
@@ -138,25 +141,7 @@ Exploratory Data Analysis project that uncovers trends in Netflix content, genre
 ---
 
 
-# 📫 Connect With Me
 
-<p>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-
-<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
-
-</a>
-
-</p>
-
----
 
 <p align="center">
 
