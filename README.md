@@ -11,6 +11,8 @@ I'm looking for early-career opportunities in data analytics, business intellige
 
 ## Selected projects
 
+<p align="center"><b>QAStore — E-commerce QA Automation</b><br>Python · Playwright · REST API · Regression testing · GitHub Actions<br><a href="https://github.com/bhardwajdevishika-sys/QAStore-Automation">Source code ↗</a> · 23 automated scenarios</p>
+
 <p align="center">
   <a href="https://github.com/bhardwajdevishika-sys/CareerTrack"><img src="./project-careertrack.svg?v=2" width="49%" alt="CareerTrack — AI-powered placement preparation with DSA, SQL, learning tasks and study sessions." /></a>
   <a href="https://github.com/bhardwajdevishika-sys/smart-resume-analyzer"><img src="./project-resume.svg?v=2" width="49%" alt="Smart Resume Analyzer — ATS compatibility scores and AI feedback using Gemini." /></a>
