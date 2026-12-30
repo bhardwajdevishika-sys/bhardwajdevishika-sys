@@ -1,171 +1,101 @@
-<h1 align="center">Hi 👋, I'm Devishika Bhardwaj</h1>
-
-<h3 align="center">
-📊 Aspiring Data Analyst | 💻 B.Tech CSE (Data Science) | 📈 SQL • Power BI • Python
-</h3>
+<p align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Devishika Bhardwaj — Data Analytics, AI and Machine Learning, Software Development. Open to opportunities." />
+</p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;SQL+%7C+Power+BI+%7C+Python;Machine+Learning+Enthusiast;Turning+Data+into+Business+Insights" />
+  <a href="#featured-work">Featured work</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#open-source">Open source</a> · <a href="#certifications">Certifications</a>
 </p>
 
----
-
-## 👩‍💻 About Me
-
-🎓 B.Tech in Computer Science & Engineering (Data Science)
-
-📊 Passionate about Data Analytics, Business Intelligence & Machine Learning
-
-📍 India
-
-💼 Open to Data Analyst & Business Intelligence Opportunities
-
-🌱 Currently learning
-
-- Advanced SQL
-- Power BI
-- Python
-- Machine Learning
-- Data Visualization
-  
-
-⚡ Fun Fact
-
-> I enjoy solving real-world business problems using data analytics and visualization.
-
----
-
-# 🚀 Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
-
----
-
-### Data Analytics
-
-<p>
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Seaborn-4B8BBE?style=for-the-badge"/>
-
-</p>
-
----
-
-### Machine Learning
-
-<p>
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
-
-</p>
-
----
-
-### Tools
-
-<p>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode"/>
-
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter"/>
-
-</p>
-
----
-
-# 📂 Featured Projects
-
-### 📊 Sales Performance Analytics using SQL & Power BI
-
-Interactive Business Intelligence dashboard built using SQL Server & Power BI to analyze sales trends, KPIs, customers and products.
-
----
-
-### 📉 Telecom Customer Churn Prediction & Analysis
-
-Machine Learning project for predicting customer churn using classification algorithms and exploratory data analysis.
-
----
-
-### 🎬 Netflix Content Analysis
-
-Exploratory Data Analysis project that uncovers trends in Netflix content, genres, release years, ratings and country-wise distribution using Python.
-
----
-### 😎 Smart Resume Analyzer
-
-Analysis Resumes and give scores about it, Also gives feedbacks and helps in improve it
-
-
-# 🏆 Certifications
-
-🎓 Complete Data Analyst Bootcamp: From Basics to Advanced (Udemy)
-
-🤖 Machine Learning with Python (freeCodeCamp)
-
-🗄️ SQL (Intermediate) – HackerRank
-
-📊 Introduction to Data Science Job Simulation – Forage
-
-✨ GenAI Powered Data Analytics Job Simulation – Forage
-
-🌱 Springboard Young Industry Program – Infosys Springboard
----
-
-
-
+## About me
+
+I'm a B.Tech Computer Science & Engineering (Data Science) student, interested in turning complex data into clear insights and building useful AI-powered applications. I enjoy working across analytics, machine learning, and software development.
+
+> **Open to early-career opportunities** in data analytics, business intelligence, and software development.
+
+## Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ CareerTrack</h3>
+      <sub>AI-POWERED WEB APPLICATION</sub>
+      <p>A full-stack placement preparation platform with DSA and SQL tracking, study sessions, daily tasks and goals.</p>
+      <code>JavaScript</code> <code>AI</code> <code>Full stack</code>
+      <p><a href="https://github.com/bhardwajdevishika-sys/CareerTrack"><b>Explore repository ↗</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Smart Resume Analyzer</h3>
+      <sub>GENERATIVE AI APPLICATION</sub>
+      <p>AI-powered resume analysis with ATS compatibility scores and actionable feedback using Gemini AI.</p>
+      <code>JavaScript</code> <code>Gemini AI</code>
+      <p><a href="https://github.com/bhardwajdevishika-sys/smart-resume-analyzer"><b>Explore repository ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ Sales Performance Analytics</h3>
+      <sub>BUSINESS INTELLIGENCE</sub>
+      <p>End-to-end sales analysis with data cleaning, KPIs and interactive dashboards for product and customer insights.</p>
+      <code>SQL Server</code> <code>Power BI</code>
+      <p><a href="https://github.com/bhardwajdevishika-sys/Sales-Performance-Analytics-using-SQL-and-PowerBI"><b>Explore repository ↗</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Customer Churn Prediction</h3>
+      <sub>PREDICTIVE MACHINE LEARNING</sub>
+      <p>Telecom customer churn analysis with exploratory data analysis, classification model comparison and explainability.</p>
+      <code>Python</code> <code>ML</code> <code>EDA</code>
+      <p><a href="https://github.com/bhardwajdevishika-sys/telecom-churn-prediction-analysis"><b>Explore repository ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>◈ Netflix Content Analysis &amp; Visualization</h3>
+      <sub>EXPLORATORY DATA ANALYSIS</sub>
+      <p>Exploring content trends, ratings, genres, release years and country-wise distribution through data cleaning and visualizations.</p>
+      <code>Pandas</code> <code>Matplotlib</code> <code>Seaborn</code>
+      <p><a href="https://github.com/bhardwajdevishika-sys/Netflix-Content-Analysis-Visualization"><b>Explore repository ↗</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="right"><a href="https://github.com/bhardwajdevishika-sys?tab=repositories">Browse all repositories →</a></p>
+
+## Technical toolkit
+
+| Focus area | Technologies |
+| :--- | :--- |
+| **Programming** | Python · SQL · Java · C++ · JavaScript |
+| **Analytics & BI** | Power BI · Excel · Pandas · NumPy · Matplotlib · Seaborn |
+| **AI & Machine Learning** | scikit-learn · TensorFlow · OpenCV |
+| **Developer tools** | Git · GitHub · Visual Studio Code · Jupyter |
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=bhardwajdevishika-sys&label=Profile+Views&color=blue&style=for-the-badge"/>
-
+  <img alt="Python" src="https://img.shields.io/badge/Python-6546A8?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-6546A8?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-6546A8?style=flat-square&amp;logo=powerbi&amp;logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-6546A8?style=flat-square&amp;logo=javascript&amp;logoColor=white" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-6546A8?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-6546A8?style=flat-square&amp;logo=git&amp;logoColor=white" />
 </p>
 
-<h3 align="center">
+## Open source
 
-⭐ Thanks for visiting my profile! ⭐
+I contribute to open-source projects, explore real-world codebases, and work on meaningful fixes and improvements.
 
-</h3>
+[View my pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3Abhardwajdevishika-sys) · [Explore my GitHub activity ↗](https://github.com/bhardwajdevishika-sys#contribution-activity)
 
-<!--
-**bhardwajdevishika-sys/bhardwajdevishika-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Certifications
 
-Here are some ideas to get you started:
+| Credential | Issuer |
+| :--- | :--- |
+| Complete Data Analyst Bootcamp: From Basics to Advanced | Udemy |
+| Machine Learning with Python | freeCodeCamp |
+| SQL (Intermediate) | HackerRank |
+| Introduction to Data Science Job Simulation | Forage |
+| GenAI Powered Data Analytics Job Simulation | Forage |
+| Springboard Young Industry Program | Infosys Springboard |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<p align="center"><b>Let's connect and build something meaningful.</b></p>
+<p align="center"><a href="https://github.com/bhardwajdevishika-sys">GitHub</a></p>
