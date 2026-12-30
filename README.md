@@ -1,40 +1,42 @@
 <p align="center"><img src="./studio-hero.png" width="100%" alt="Devishika Bhardwaj — Data Analytics, AI and ML, Software. A futuristic lavender data studio with a holographic neural network." /></p>
-<p align="center"><img src="./studio-status.svg" width="100%" alt="Open to opportunities — B.Tech Computer Science and Engineering, Data Science." /></p>
+<p align="center"><img src="./studio-status.svg?v=2" width="100%" alt="Open to opportunities — B.Tech Computer Science and Engineering, Data Science." /></p>
 
-<p align="center"><a href="#featured-work">Featured work</a> · <a href="#github-contributions">GitHub contributions</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#certifications">Certifications</a></p>
+<p align="center"><a href="#selected-projects">Projects</a> · <a href="#github-contributions">GitHub contributions</a> · <a href="#skills-and-tools">Skills &amp; tools</a> · <a href="#certifications">Certifications</a></p>
 
-## About me
+## A little about me
 
-I'm a B.Tech Computer Science & Engineering (Data Science) student, interested in turning complex data into clear insights and building useful AI-powered applications. I enjoy working across analytics, machine learning, and software development. I'm open to early-career opportunities in data analytics, business intelligence, and software development.
+Hi, I'm Devishika! I'm studying Computer Science & Engineering with a focus on Data Science. I like exploring datasets, building AI-powered tools and figuring out how things work. Python, SQL and Power BI are some of the tools I use in my projects.
 
-## Featured work
+I'm looking for early-career opportunities in data analytics, business intelligence and software development.
+
+## Selected projects
 
 <p align="center">
-  <a href="https://github.com/bhardwajdevishika-sys/CareerTrack"><img src="./project-careertrack.svg" width="49%" alt="CareerTrack — AI-powered placement preparation with DSA, SQL, learning tasks and study sessions." /></a>
-  <a href="https://github.com/bhardwajdevishika-sys/smart-resume-analyzer"><img src="./project-resume.svg" width="49%" alt="Smart Resume Analyzer — ATS compatibility scores and AI feedback using Gemini." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/CareerTrack"><img src="./project-careertrack.svg?v=2" width="49%" alt="CareerTrack — AI-powered placement preparation with DSA, SQL, learning tasks and study sessions." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/smart-resume-analyzer"><img src="./project-resume.svg?v=2" width="49%" alt="Smart Resume Analyzer — ATS compatibility scores and AI feedback using Gemini." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bhardwajdevishika-sys/Sales-Performance-Analytics-using-SQL-and-PowerBI"><img src="./project-sales.svg" width="49%" alt="Sales Performance Analytics — data cleaning, SQL Server KPIs and Power BI dashboards." /></a>
-  <a href="https://github.com/bhardwajdevishika-sys/telecom-churn-prediction-analysis"><img src="./project-churn.svg" width="49%" alt="Customer Churn Prediction — telecom data analysis, classification and model comparison." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/Sales-Performance-Analytics-using-SQL-and-PowerBI"><img src="./project-sales.svg?v=2" width="49%" alt="Sales Performance Analytics — data cleaning, SQL Server KPIs and Power BI dashboards." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/telecom-churn-prediction-analysis"><img src="./project-churn.svg?v=2" width="49%" alt="Customer Churn Prediction — telecom data analysis, classification and model comparison." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bhardwajdevishika-sys/Netflix-Content-Analysis-Visualization"><img src="./project-netflix.svg" width="49%" alt="Netflix Content Analysis — Python data visualization of genres, ratings and trends." /></a>
-  <a href="https://github.com/bhardwajdevishika-sys?tab=repositories"><img src="./project-explore.svg" width="49%" alt="Explore all public repositories." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/Netflix-Content-Analysis-Visualization"><img src="./project-netflix.svg?v=2" width="49%" alt="Netflix Content Analysis — Python data visualization of genres, ratings and trends." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys?tab=repositories"><img src="./project-explore.svg?v=2" width="49%" alt="Explore all public repositories." /></a>
 </p>
 
 ## GitHub contributions
 
 <p align="center"><a href="https://github.com/bhardwajdevishika-sys#contribution-activity"><img src="./contribution-dashboard.svg" width="100%" alt="GitHub snapshot on December 30, 2026: 100 contributions in the last year, 25 active days, a six-day current and longest streak, and 24 repositories. The calendar shows daily contribution counts." /></a></p>
 
-<sub>Verified snapshot from my GitHub calendar on December 30, 2026. <a href="https://github.com/bhardwajdevishika-sys#contribution-activity">View live contribution activity ↗</a></sub>
+<sub>Calendar snapshot from December 30, 2026. <a href="https://github.com/bhardwajdevishika-sys#contribution-activity">View live contribution activity ↗</a></sub>
 
-I contribute to open-source projects, explore real-world codebases, and work on meaningful fixes and improvements.
+I enjoy contributing to open source, especially fixing bugs and making small improvements in existing projects.
 
 [View my pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3Abhardwajdevishika-sys)
 
-## Technical toolkit
+## Skills and tools
 
 | Focus area | Technologies |
 | :--- | :--- |
@@ -65,5 +67,5 @@ I contribute to open-source projects, explore real-world codebases, and work on 
 
 ---
 
-<p align="center"><b>Let's connect and build something meaningful.</b></p>
+<p align="center"><b>Thanks for stopping by!</b></p>
 <p align="center"><a href="https://github.com/bhardwajdevishika-sys">GitHub</a> · <a href="https://github.com/bhardwajdevishika-sys?tab=repositories">Repositories</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3Abhardwajdevishika-sys">Pull requests</a></p>
