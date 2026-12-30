@@ -23,8 +23,10 @@ I'm looking for early-career opportunities in data analytics, business intellige
 
 <p align="center">
   <a href="https://github.com/bhardwajdevishika-sys/Netflix-Content-Analysis-Visualization"><img src="./project-netflix.svg?v=2" width="49%" alt="Netflix Content Analysis — Python data visualization of genres, ratings and trends." /></a>
-  <a href="https://github.com/bhardwajdevishika-sys?tab=repositories"><img src="./project-explore.svg?v=2" width="49%" alt="Explore all public repositories." /></a>
+  <a href="https://github.com/bhardwajdevishika-sys/LinkLens"><img src="./project-linklens.svg" width="49%" alt="LinkLens — privacy-first URL inspection and explainable risk indicators." /></a>
 </p>
+
+<p align="center"><a href="https://github.com/bhardwajdevishika-sys?tab=repositories">Explore all public repositories ↗</a></p>
 
 ## GitHub contributions
 
