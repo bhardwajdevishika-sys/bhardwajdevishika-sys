@@ -26,6 +26,8 @@ I'm looking for early-career opportunities in data analytics, business intellige
   <a href="https://github.com/bhardwajdevishika-sys/LinkLens"><img src="./project-linklens.svg" width="49%" alt="LinkLens — privacy-first URL inspection and explainable risk indicators." /></a>
 </p>
 
+<p align="center"><b>LinkLens:</b> <a href="https://bhardwajdevishika-sys.github.io/LinkLens/">Live demo ↗</a> · <a href="https://github.com/bhardwajdevishika-sys/LinkLens">Source code</a></p>
+
 <p align="center"><a href="https://github.com/bhardwajdevishika-sys?tab=repositories">Explore all public repositories ↗</a></p>
 
 ## GitHub contributions
