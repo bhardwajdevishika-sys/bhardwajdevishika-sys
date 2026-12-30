@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-labelledby="t"><title id="t">Open to opportunities — B.Tech CSE, Data Science</title>
+<defs><linearGradient id="g"><stop stop-color="#111428"/><stop offset="1" stop-color="#271947"/></linearGradient><linearGradient id="a"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient></defs>
+<style>.ring{transform-origin:32px 32px;animation:pulse 2.4s ease-out infinite}.dash{animation:signal 5s linear infinite}@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}@keyframes signal{to{stroke-dashoffset:-160}}@media(prefers-reduced-motion:reduce){.ring,.dash{animation:none}}</style>
+<rect x="1" y="1" width="998" height="62" rx="13" fill="url(#g)" stroke="#514473"/>
+<circle cx="32" cy="32" r="8" fill="none" stroke="#67E8F9" class="ring" stroke-width="2"/><circle cx="32" cy="32" r="5" fill="#67E8F9"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="51" y="38" font-size="16" fill="#E7E3FA" font-weight="650" letter-spacing=".5">OPEN TO OPPORTUNITIES</text><text x="970" y="38" text-anchor="end" font-size="16" fill="#C4B5FD" font-weight="600">B.TECH CSE · DATA SCIENCE</text></g>
+<path d="M350 32h28l9-8 13 16 14-16 11 8h160" stroke="url(#a)" stroke-width="1.8" fill="none" opacity=".3"/><path d="M350 32h28l9-8 13 16 14-16 11 8h160" stroke="url(#a)" stroke-width="2.8" stroke-dasharray="12 28" class="dash" fill="none"/></svg>
