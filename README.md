@@ -11,6 +11,8 @@ I'm looking for early-career opportunities in data analytics, business intellige
 
 ## Selected projects
 
+<p align="center"><b>SmartSpend — Personal Finance Dashboard</b><br>JavaScript · Expense tracking · Budget analytics · Receipt OCR · Savings goals<br><a href="https://github.com/bhardwajdevishika-sys/SmartSpend">Source code ↗</a> · <a href="https://bhardwajdevishika-sys.github.io/SmartSpend/">Live demo ↗</a> · 15 automated tests</p>
+
 <p align="center"><b>QAStore — E-commerce QA Automation</b><br>Python · Playwright · REST API · Regression testing · GitHub Actions<br><a href="https://github.com/bhardwajdevishika-sys/QAStore-Automation">Source code ↗</a> · <a href="https://bhardwajdevishika-sys.github.io/QAStore-Automation/">Live demo ↗</a> · 23 automated scenarios</p>
 
 <p align="center">
